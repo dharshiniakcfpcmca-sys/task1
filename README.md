@@ -78,11 +78,6 @@ AI-Chatbot-College-Enquiry/
 5. Access the embedded Campus Guide Chatbot.
 6. Click **Open in New Tab** to launch the chatbot separately.
 
-## 🌐 Live Demo
-
-**Campus Guide Chatbot:**
-
-https://campus-guide-bot-37.lovable.app
 
 ## 🔮 Future Enhancements
 
