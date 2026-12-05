@@ -68,6 +68,9 @@ AI-Chatbot-College-Enquiry/
 │
 └── index.html
 ```
+<img width="365" height="440" alt="Screenshot 2026-12-05 235348" src="https://github.com/user-attachments/assets/3d1fa59b-7d63-4663-94f8-2e6e4fa520a2" />
+<img width="378" height="427" alt="Screenshot 2026-12-05 235047" src="https://github.com/user-attachments/assets/f884855d-4689-41e8-bf5e-75342d6bc423" />
+<img width="902" height="440" alt="Screenshot 2026-12-05 234923" src="https://github.com/user-attachments/assets/b37fa0e1-3ad7-4a82-818b-9c4d373dcbd7" />
 
 ## ⚙️ How to Run
 
